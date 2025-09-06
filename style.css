@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    height: 100vh;
+}
+
+.weather-container {
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border-radius: 20px;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px 40px;
+    text-align: center;
+    transition: box-shadow 0.3s;
+}
+
+.weather-container:hover {
+    box-shadow: 0 12px 48px 0 rgba(31, 38, 135, 0.47);
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #66a6ff;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #89f7fe;
+}
+
+button {
+    background: linear-gradient(90deg, #66a6ff 0%, #89f7fe 100%);
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(66, 166, 255, 0.2);
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #89f7fe 0%, #66a6ff 100%);
+}
+
+.weather-result {
+    margin-top: 1.5rem;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(102, 166, 255, 0.1);
+    box-shadow: 0 2px 8px rgba(102, 166, 255, 0.15);
+    min-height: 120px;
+}
+
+.weather-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.weather-icon {
+    width: 64px;
+    height: 64px;
+}
+
+.temp {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.details {
+    text-align: left;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+@media (max-width: 500px) {
+    .weather-container {
+        padding: 20px 10px;
+    }
+    .weather-result {
+        padding: 10px;
+    }
+    .weather-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+.weather-icon {
+    background: grey;
+    border-radius: 50%;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    padding: 12px;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-right: 16px;
+    display: inline-block;
+}
